@@ -1,0 +1,272 @@
+<!-- ملف: /public/profile.html -->
+<div class="profile-container">
+    <!-- غلاف الملف الشخصي -->
+    <div class="profile-cover">
+        <div class="cover-photo" style="background-image: url('assets/images/default-cover.jpg')">
+            <div class="cover-overlay"></div>
+            <div class="profile-actions">
+                <button class="btn btn-outline"><i class="fas fa-camera"></i> تغيير الصورة</button>
+                <button class="btn btn-outline"><i class="fas fa-cog"></i> تعديل الملف</button>
+            </div>
+        </div>
+        
+        <div class="profile-info">
+            <div class="profile-pic-container">
+                <img src="assets/images/default-profile.jpg" alt="صورة الملف الشخصي" class="profile-pic">
+                <button class="edit-profile-pic"><i class="fas fa-camera"></i></button>
+            </div>
+            
+            <div class="profile-details">
+                <h1 class="profile-name">اسم المستخدم</h1>
+                <p class="profile-bio">وصف المستخدم</p>
+                
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-user-friends"></i>
+                        <span class="stat-count">0</span> أصدقاء
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-pen"></i>
+                        <span class="stat-count">0</span> منشورات
+                    </div>
+                </div>
+                
+                <div class="profile-completeness">
+                    <div class="completeness-bar">
+                        <div class="completeness-progress" style="width: 0%"></div>
+                    </div>
+                    <span class="completeness-text">0% مكتمل</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- محتوى الملف الشخصي -->
+    <div class="profile-content">
+        <!-- الشريط الجانبي -->
+        <aside class="profile-sidebar">
+            <div class="sidebar-section">
+                <h3>معلومات عني</h3>
+                <ul class="profile-info-list">
+                    <li>
+                        <i class="fas fa-birthday-cake"></i>
+                        <span class="info-label">تاريخ الميلاد:</span>
+                        <span class="info-value">غير محدد</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-venus-mars"></i>
+                        <span class="info-label">الجنس:</span>
+                        <span class="info-value">غير محدد</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-calendar-alt"></i>
+                        <span class="info-label">تاريخ الانضمام:</span>
+                        <span class="info-value">اليوم</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>الأصدقاء المشتركين</h3>
+                <div class="mutual-friends">
+                    <!-- سيتم تحميل الأصدقاء المشتركين هنا -->
+                </div>
+                <button class="btn btn-outline view-all-friends">عرض جميع الأصدقاء</button>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>الصور</h3>
+                <div class="profile-photos">
+                    <div class="photo-grid">
+                        <!-- سيتم تحميل الصور هنا -->
+                    </div>
+                    <button class="btn btn-outline view-all-photos">عرض جميع الصور</button>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- المحتوى الرئيسي -->
+        <main class="profile-main">
+            <div class="profile-tabs">
+                <button class="tab-btn active" data-tab="posts">المنشورات</button>
+                <button class="tab-btn" data-tab="about">معلومات</button>
+                <button class="tab-btn" data-tab="friends">الأصدقاء</button>
+                <button class="tab-btn" data-tab="photos">الصور</button>
+                <button class="tab-btn" data-tab="activity">النشاط</button>
+            </div>
+            
+            <!-- قسم المنشورات -->
+            <section id="posts" class="tab-content active">
+                <div class="post-creator">
+                    <img src="assets/images/default-profile.jpg" alt="صورة الملف الشخصي">
+                    <input type="text" placeholder="اكتب شيئاً على الحائط...">
+                </div>
+                
+                <div class="profile-posts">
+                    <!-- سيتم تحميل المنشورات هنا -->
+                </div>
+                
+                <button class="btn btn-outline load-more-posts">تحميل المزيد</button>
+            </section>
+            
+            <!-- قسم المعلومات -->
+            <section id="about" class="tab-content">
+                <div class="about-section">
+                    <h3>نظرة عامة</h3>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-info-circle"></i>
+                            <div>
+                                <h4>حول</h4>
+                                <p class="about-bio">لا يوجد وصف شخصي</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <div>
+                                <h4>تاريخ الميلاد</h4>
+                                <p class="about-birthdate">غير محدد</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-venus-mars"></i>
+                            <div>
+                                <h4>الجنس</h4>
+                                <p class="about-gender">غير محدد</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-section">
+                    <h3>الإحصائيات</h3>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-user-friends"></i>
+                            <div>
+                                <h4>الأصدقاء</h4>
+                                <p class="friends-count">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-pen"></i>
+                            <div>
+                                <h4>المنشورات</h4>
+                                <p class="posts-count">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>تاريخ الانضمام</h4>
+                                <p class="join-date">اليوم</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- قسم الأصدقاء -->
+            <section id="friends" class="tab-content">
+                <div class="friends-filter">
+                    <button class="filter-btn active">جميع الأصدقاء</button>
+                    <button class="filter-btn">الأصدقاء المشتركين</button>
+                    <button class="filter-btn">حسب المدينة</button>
+                </div>
+                
+                <div class="friends-grid">
+                    <!-- سيتم تحميل الأصدقاء هنا -->
+                </div>
+                
+                <button class="btn btn-outline load-more-friends">تحميل المزيد</button>
+            </section>
+            
+            <!-- قسم الصور -->
+            <section id="photos" class="tab-content">
+                <div class="photos-filter">
+                    <button class="filter-btn active">جميع الصور</button>
+                    <button class="filter-btn">صور الملف الشخصي</button>
+                    <button class="filter-btn">صور الغلاف</button>
+                    <button class="filter-btn">الصور المنشورة</button>
+                </div>
+                
+                <div class="photos-grid">
+                    <!-- سيتم تحميل الصور هنا -->
+                </div>
+                
+                <button class="btn btn-outline load-more-photos">تحميل المزيد</button>
+            </section>
+            
+            <!-- قسم النشاط -->
+            <section id="activity" class="tab-content">
+                <div class="activity-filter">
+                    <button class="filter-btn active">الكل</button>
+                    <button class="filter-btn">المنشورات</button>
+                    <button class="filter-btn">التعليقات</button>
+                    <button class="filter-btn">الإعجابات</button>
+                </div>
+                
+                <div class="activity-timeline">
+                    <!-- سيتم تحميل النشاط هنا -->
+                </div>
+                
+                <button class="btn btn-outline load-more-activity">تحميل المزيد</button>
+            </section>
+        </main>
+    </div>
+</div>
+
+<!-- نافذة تعديل الملف الشخصي -->
+<div class="modal" id="edit-profile-modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h2>تعديل الملف الشخصي</h2>
+        
+        <form id="edit-profile-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="first-name">الاسم الأول</label>
+                    <input type="text" id="first-name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="last-name">الاسم الأخير</label>
+                    <input type="text" id="last-name">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="bio">نبذة عنك</label>
+                <textarea id="bio" rows="3"></textarea>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="birth-date">تاريخ الميلاد</label>
+                    <input type="date" id="birth-date">
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">الجنس</label>
+                    <select id="gender">
+                        <option value="">اختر...</option>
+                        <option value="male">ذكر</option>
+                        <option value="female">أنثى</option>
+                        <option value="other">آخر</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>صورة الملف الشخصي</label>
+                <div class="profile-pic-upload">
+                    <img src="assets/images/default-profile.jpg" alt="صورة الملف الشخصي" id="profile-pic-preview">
+                    <input type="file" id="profile-pic-upload" accept="image/*">
+                    <label for="profile-pic-upload" class="btn btn-outline">اختر صورة</label>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">حفظ التغييرات</button>
+        </form>
+    </div>
+</div>

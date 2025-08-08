@@ -1,0 +1,223 @@
+<!-- ملف: /public/settings.html -->
+<div class="settings-container">
+    <div class="settings-sidebar">
+        <h3>الإعدادات</h3>
+        <nav class="settings-nav">
+            <a href="#privacy" class="active"><i class="fas fa-lock"></i> الخصوصية</a>
+            <a href="#notifications"><i class="fas fa-bell"></i> الإشعارات</a>
+            <a href="#appearance"><i class="fas fa-palette"></i> المظهر</a>
+            <a href="#account"><i class="fas fa-user-cog"></i> الحساب</a>
+            <a href="#security"><i class="fas fa-shield-alt"></i> الأمان</a>
+        </nav>
+    </div>
+    
+    <div class="settings-content">
+        <!-- قسم الخصوصية -->
+        <section id="privacy" class="settings-section active">
+            <h2>إعدادات الخصوصية</h2>
+            
+            <div class="setting-item">
+                <h4>خصوصية الملف الشخصي</h4>
+                <p>من يمكنه رؤية ملفك الشخصي؟</p>
+                <select class="setting-select" data-setting="privacy_profile">
+                    <option value="public">عام (كل المستخدمين)</option>
+                    <option value="friends">الأصدقاء فقط</option>
+                    <option value="private">خاص (لا أحد)</option>
+                </select>
+            </div>
+            
+            <div class="setting-item">
+                <h4>خصوصية المنشورات</h4>
+                <p>من يمكنه رؤية منشوراتك الجديدة؟</p>
+                <select class="setting-select" data-setting="privacy_posts">
+                    <option value="public">عام (كل المستخدمين)</option>
+                    <option value="friends">الأصدقاء فقط</option>
+                    <option value="only_me">أنا فقط</option>
+                </select>
+            </div>
+            
+            <div class="setting-item">
+                <h4>إدارة المنشورات القديمة</h4>
+                <p>تقييد الوصول إلى المنشورات القديمة</p>
+                <button class="btn btn-secondary">إدارة المنشورات القديمة</button>
+            </div>
+            
+            <button class="btn btn-primary save-settings" data-section="privacy">حفظ التغييرات</button>
+        </section>
+        
+        <!-- قسم الإشعارات -->
+        <section id="notifications" class="settings-section">
+            <h2>إعدادات الإشعارات</h2>
+            
+            <div class="setting-item">
+                <h4>الإشعارات عبر البريد الإلكتروني</h4>
+                <p>تلقي إشعارات عبر البريد الإلكتروني حول الأنشطة المهمة</p>
+                <label class="switch">
+                    <input type="checkbox" class="setting-toggle" data-setting="notification_email">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            
+            <div class="setting-item">
+                <h4>الإشعارات الفورية</h4>
+                <p>تلقي إشعارات فورية على الجهاز عند حدوث أنشطة جديدة</p>
+                <label class="switch">
+                    <input type="checkbox" class="setting-toggle" data-setting="notification_push">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            
+            <div class="notification-types">
+                <h4>أنواع الإشعارات</h4>
+                
+                <div class="notification-type">
+                    <h5>إعجابات وتعليقات</h5>
+                    <p>عندما يعجب أحدهم بمنشورك أو يعلق عليه</p>
+                    <label class="switch">
+                        <input type="checkbox" class="notification-toggle" data-type="likes_comments" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                
+                <div class="notification-type">
+                    <h5>طلبات الصداقة</h5>
+                    <p>عندما يرسل لك أحدهم طلب صداقة</p>
+                    <label class="switch">
+                        <input type="checkbox" class="notification-toggle" data-type="friend_requests" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                
+                <div class="notification-type">
+                    <h5>الرسائل</h5>
+                    <p>عندما يرسل لك أحدهم رسالة</p>
+                    <label class="switch">
+                        <input type="checkbox" class="notification-toggle" data-type="messages" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+            
+            <button class="btn btn-primary save-settings" data-section="notifications">حفظ التغييرات</button>
+        </section>
+        
+        <!-- قسم المظهر -->
+        <section id="appearance" class="settings-section">
+            <h2>إعدادات المظهر</h2>
+            
+            <div class="setting-item">
+                <h4>الوضع المظلم</h4>
+                <p>تغيير مظهر التطبيق إلى الوضع المظلم</p>
+                <label class="switch">
+                    <input type="checkbox" class="setting-toggle" data-setting="theme">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            
+            <div class="setting-item">
+                <h4>اللغة</h4>
+                <p>اختر لغة واجهة التطبيق</p>
+                <select class="setting-select" data-setting="language">
+                    <option value="ar">العربية</option>
+                    <option value="en">English</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+            
+            <div class="setting-item">
+                <h4>حجم الخط</h4>
+                <p>ضبط حجم النص في التطبيق</p>
+                <div class="font-size-controls">
+                    <button class="font-size-decrease">A-</button>
+                    <div class="font-size-preview">نص تجريبي</div>
+                    <button class="font-size-increase">A+</button>
+                </div>
+            </div>
+            
+            <button class="btn btn-primary save-settings" data-section="appearance">حفظ التغييرات</button>
+        </section>
+        
+        <!-- قسم الحساب -->
+        <section id="account" class="settings-section">
+            <h2>إعدادات الحساب</h2>
+            
+            <div class="setting-item">
+                <h4>معلومات الحساب</h4>
+                <p>تحديث المعلومات الأساسية للحساب</p>
+                <button class="btn btn-secondary" id="edit-profile">تعديل الملف الشخصي</button>
+            </div>
+            
+            <div class="setting-item">
+                <h4>تغيير كلمة المرور</h4>
+                <p>قم بتحديث كلمة المرور الخاصة بك</p>
+                <button class="btn btn-secondary" id="change-password">تغيير كلمة المرور</button>
+            </div>
+            
+            <div class="setting-item">
+                <h4>حذف الحساب</h4>
+                <p>حذف حسابك بشكل دائم من المنصة</p>
+                <button class="btn btn-danger" id="delete-account">حذف الحساب</button>
+            </div>
+        </section>
+        
+        <!-- قسم الأمان -->
+        <section id="security" class="settings-section">
+            <h2>إعدادات الأمان</h2>
+            
+            <div class="setting-item">
+                <h4>جلسات التسجيل</h4>
+                <p>إدارة الأجهزة التي قمت بتسجيل الدخول منها</p>
+                <button class="btn btn-secondary" id="manage-sessions">إدارة الجلسات</button>
+            </div>
+            
+            <div class="setting-item">
+                <h4>المصادقة الثنائية</h4>
+                <p>إضافة طبقة أمان إضافية لحسابك</p>
+                <label class="switch">
+                    <input type="checkbox" id="two-factor-auth">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            
+            <div class="setting-item">
+                <h4>نشاط الحساب</h4>
+                <p>عرض سجل أنشطة الحساب المشبوهة</p>
+                <button class="btn btn-secondary" id="view-activity">عرض النشاط</button>
+            </div>
+        </section>
+    </div>
+</div>
+
+<!-- نافذة تغيير كلمة المرور -->
+<div class="modal" id="password-modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h3>تغيير كلمة المرور</h3>
+        
+        <form id="password-form">
+            <div class="form-group">
+                <label for="current-password">كلمة المرور الحالية</label>
+                <input type="password" id="current-password" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="new-password">كلمة المرور الجديدة</label>
+                <input type="password" id="new-password" required>
+                <div class="password-strength">
+                    <span class="strength-bar"></span>
+                    <span class="strength-bar"></span>
+                    <span class="strength-bar"></span>
+                    <span class="strength-text"></span>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="confirm-password">تأكيد كلمة المرور</label>
+                <input type="password" id="confirm-password" required>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">تغيير كلمة المرور</button>
+        </form>
+    </div>
+</div>

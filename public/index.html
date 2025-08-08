@@ -1,0 +1,122 @@
+<!-- ملف: /public/index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSphere - منصة التواصل الاجتماعي</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- شريط التنقل الجانبي -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-globe"></i>
+                <h1>SocialSphere</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="#" class="active"><i class="fas fa-home"></i> الرئيسية</a>
+                <a href="#"><i class="fas fa-user-friends"></i> الأصدقاء</a>
+                <a href="#"><i class="fas fa-bell"></i> الإشعارات</a>
+                <a href="#"><i class="fas fa-envelope"></i> الرسائل</a>
+                <a href="#"><i class="fas fa-cog"></i> الإعدادات</a>
+            </nav>
+            
+            <div class="user-profile">
+                <img src="assets/images/default-profile.jpg" alt="صورة الملف الشخصي">
+                <div class="user-info">
+                    <span class="username">اسم المستخدم</span>
+                    <span class="status">نشط الآن</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- المحتوى الرئيسي -->
+        <main class="main-content">
+            <div class="stories-container">
+                <!-- ستوريات المستخدمين -->
+            </div>
+            
+            <div class="post-creator">
+                <div class="post-input">
+                    <img src="assets/images/default-profile.jpg" alt="صورة الملف الشخصي">
+                    <input type="text" placeholder="ماذا يدور في ذهنك؟">
+                </div>
+                <div class="post-options">
+                    <button><i class="fas fa-image"></i> صورة/فيديو</button>
+                    <button><i class="fas fa-smile"></i> مشاعر</button>
+                    <button class="post-button">نشر</button>
+                </div>
+            </div>
+            
+            <div class="posts-container">
+                <!-- منشورات المستخدمين -->
+            </div>
+        </main>
+
+        <!-- الشريط الجانبي الأيمن -->
+        <aside class="right-sidebar">
+            <div class="contacts-section">
+                <h3>جهات الاتصال</h3>
+                <div class="contacts-list">
+                    <!-- قائمة الأصدقاء النشطين -->
+                </div>
+            </div>
+            
+            <div class="suggestions-section">
+                <h3>أشخاص قد تعرفهم</h3>
+                <div class="suggestions-list">
+                    <!-- اقتراحات صداقات -->
+                </div>
+            </div>
+        </aside>
+    </div><!-- إضافة إلى index.html -->
+<div class="chat-container">
+    <div class="chat-header">
+        <button class="chat-close"><i class="fas fa-times"></i></button>
+        <span class="username">اسم المستخدم</span>
+        <img src="assets/images/default-profile.jpg" alt="صورة الملف الشخصي">
+    </div>
+    
+    <div class="chat-messages">
+        <!-- الرسائل تظهر هنا -->
+    </div>
+    
+    <div class="chat-input-area">
+        <input type="text" class="chat-input" placeholder="اكتب رسالة...">
+        <input type="file" class="chat-file-input" accept="image/*,video/*" style="display: none;">
+        <button class="chat-attach-button"><i class="fas fa-paperclip"></i></button>
+        <button class="chat-send-button"><i class="fas fa-paper-plane"></i></button>
+    </div>
+</div>
+<!-- تعديل على عنصر المنشور في main.js -->
+<div class="post" data-post-id="${post.id}">
+    <!-- ... عناصر المنشور الأخرى ... -->
+    
+    <div class="post-stats">
+        <span class="likes-count">${post.like_count} إعجابات</span>
+        <span class="comments-count">${post.comment_count} تعليقات</span>
+    </div>
+    
+    <div class="post-actions">
+        <button class="like-button ${post.is_liked ? 'liked' : ''}" data-post-id="${post.id}">
+            <i class="${post.is_liked ? 'fas' : 'far'} fa-thumbs-up"></i> أعجبني
+        </button>
+        <button class="comment-button" data-post-id="${post.id}">
+            <i class="fas fa-comment"></i> تعليق
+        </button>
+        <button class="share-button" data-post-id="${post.id}">
+            <i class="fas fa-share"></i> مشاركة
+        </button>
+    </div>
+    
+    <div class="comments-section">
+        <!-- سيتم تحميل التعليقات هنا عند الطلب -->
+    </div>
+</div>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
